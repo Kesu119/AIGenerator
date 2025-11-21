@@ -1,0 +1,26 @@
+//footer scss
+
+.tab-list {
+  h5 {
+    color: $blue;
+  }
+  li {
+    &:hover {
+      color: $blue;
+    }
+  }
+}
+
+.icon-back {
+  height: 40px;
+  width: 40px;
+  border-radius: 12px;
+  &:hover {
+    background-color: rgba(lighten($blue, 20%), 0.2);
+  }
+}
+
+.footer-logo {
+  height: 70px;
+  width: 70px;
+}

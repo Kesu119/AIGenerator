@@ -1,0 +1,250 @@
+//card scss
+.card {
+  //feature section
+  &.card-icon-div {
+    background-color: rgba(darken($gray-700, 20%), 0.4);
+    backdrop-filter: blur(2px);
+    transition: all 0.3s ease;
+    color: $white !important;
+    border: 1px solid rgba($gray-300, 0.2);
+    &:hover {
+      border: 1px solid $success;
+      box-shadow: 0px 10px 23px rgba(lighten($success, 20%), 0.2);
+      transform: translateY(-5px);
+    }
+
+    .icon-img {
+      height: 50px;
+      width: 50px;
+      border-radius: 25%;
+    }
+  }
+  &.feature-card {
+    background-color: rgba(darken($gray-700, 20%), 0.4);
+    backdrop-filter: blur(2px);
+    transition: all 0.3s ease;
+    border-radius: 10px;
+    border: 1px solid rgba($gray-300, 0.2);
+    color: $white !important;
+    .feature-icon {
+      height: 60px;
+      width: 60px;
+      border-radius: 25%;
+      transition: transform 0.3s ease;
+    }
+    &:hover {
+      box-shadow: 0px 10px 23px rgba(lighten($success, 20%), 0.5);
+      transform: translateY(-10px);
+      .feature-icon {
+        transform: scale(1.1);
+      }
+      h4 {
+        color: $success;
+      }
+    }
+  }
+
+  //about section
+  &.about-icon-card {
+    background-color: rgba(darken($gray-700, 20%), 0.3);
+    backdrop-filter: blur(2px);
+    transition: all 0.3s ease;
+    border-radius: 10px;
+    color: $white !important;
+    border: 1px solid rgba($gray-300, 0.2);
+
+    .about-icon {
+      height: 50px;
+      width: 50px;
+      border-radius: 25%;
+    }
+    &:hover {
+      box-shadow: 0px 10px 23px rgba(lighten($success, 20%), 0.4);
+      transform: translateY(-10px);
+    }
+    i {
+      font-size: 10px;
+      text-align: center;
+    }
+  }
+  &.review-card {
+    background-color: rgba(darken($gray-700, 20%), 0.4);
+    backdrop-filter: blur(2px);
+    transition: all 0.3s ease;
+    border-radius: 10px;
+    color: $white !important;
+    border: 0.2px solid $success;
+    .stars {
+      color: lighten($yellow, 10%);
+      font-size: 15px;
+    }
+    .quotes {
+      font-size: 10px;
+      font-family: "Courier New", Courier, monospace;
+      color: $gray-400;
+    }
+
+    .user-pic-div {
+      height: 60px;
+      width: 60px;
+      .user-pic {
+        border-radius: 50%;
+      }
+    }
+    &:hover {
+      box-shadow: 0px 10px 23px rgba(lighten($success, 20%), 0.3);
+      transform: translateY(-13px);
+    }
+  }
+
+  //price section
+  &.price-card {
+    background-color: rgba(darken($gray-700, 20%), 0.3);
+    backdrop-filter: blur(5px);
+    transition: all 0.3s ease;
+    border-radius: 10px;
+    color: $white !important;
+
+    .price-icon {
+      height: 70px;
+      width: 70px;
+      border-radius: 25%;
+    }
+
+    .service-list {
+      i {
+        color: $success;
+      }
+    }
+    &.price-2 {
+      border: 0.2px solid $blue;
+      transition: all 0.3s ease;
+      transform: scale(1);
+
+      .card-ribon {
+        right: -53px;
+        left: auto;
+        padding: 5px 69px;
+        top: 40px;
+        transform: rotate(45deg);
+        font-size: 15px;
+        @media (max-width: 320px) {
+          right: -65px;
+          left: auto;
+          padding: 2px 69px;
+          top: 35px;
+          transform: rotate(45deg);
+          font-size: 15px;
+        }
+      }
+
+      &:hover {
+        transform: scale(1);
+      }
+    }
+
+    &.price-1,
+    &.price-3 {
+      transition: all 0.3s ease;
+      transform: scale(0.9);
+      border: 1px solid rgba($gray-300, 0.2);
+
+      &:hover {
+        border: 0.2px solid $blue;
+        transform: scale(1);
+      }
+    }
+    &:hover {
+      box-shadow: 0px 5px 30px $blue;
+    }
+  }
+
+  //faqs section
+  &.que-card {
+    background-color: rgba(lighten($gray-700, 20%), 0.1);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba($gray-300, 0.2);
+    border-radius: 12px;
+    color: $white !important;
+  }
+
+  //blog section
+  &.blog-card {
+    background-color: rgba(darken($gray-700, 20%), 0.3);
+    backdrop-filter: blur(5px);
+    color: $white !important;
+    border: 1px solid rgba($gray-300, 0.2);
+    transition: all 0.3s ease;
+    .img-span {
+      background-color: $blue;
+      color: $white;
+    }
+    .time-info {
+      background-color: rgba(lighten($blue, 20%), 0.2);
+      color: $white;
+    }
+    span {
+      font-size: 13px;
+    }
+    .footer {
+      span,
+      i {
+        transition: all 0.3sec ease;
+      }
+    }
+    &:hover {
+      transform: translateY(-10px);
+      box-shadow: 0px 5px 30px $blue;
+      h4 {
+        color: $blue;
+      }
+      .blog-card-footer {
+        background-color: rgba(lighten($blue, 20%), 0.2);
+        border-radius: 12px;
+
+        i {
+          transform: translateX(5px);
+        }
+      }
+    }
+  }
+
+  //SIGN-UP PAGE SCSS
+  //Auth-page sign-up page
+  &.auth-card {
+    background-color: rgba(darken($gray-700, 20%), 0.3);
+    backdrop-filter: blur(5px);
+    color: $white !important;
+    border: 1px solid rgba($gray-300, 0.2);
+
+    .icon-sign-up-back {
+      height: 40px;
+      width: 40px;
+      border-radius: 50%;
+      border: 1px solid $blue;
+
+      &:hover {
+        background: rgba($blue, 0.2);
+      }
+    }
+  }
+
+  //SIGN-IN PAGE SCSs
+  &.auth-sign-in-card {
+    background-color: rgba(darken($gray-700, 20%), 0.3);
+    backdrop-filter: blur(5px);
+    color: $white !important;
+    border: 1px solid rgba($gray-300, 0.2);
+
+    .icon-sign-in-back {
+      height: 40px;
+      width: 40px;
+      border-radius: 50%;
+      border: 1px solid $blue;
+
+      &:hover {
+        background: rgba($blue, 0.2);
+      }
+    }
+  }
+}

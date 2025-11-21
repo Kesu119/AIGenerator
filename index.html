@@ -1,0 +1,1486 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ai Image Generator</title>
+
+  <!-- font awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- remix icon -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/bootstrap.min.css" />
+  <link rel="stylesheet" href="./css/style.css" />
+
+</head>
+
+<body>
+  <!-- navbar -->
+  <nav class="navbar navbar-expand-lg z-1">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <img src="./images/ai-logo2.png" alt="logo" class="nav-logo" />
+        <span class="fw-bold d-none d-md-inline text-gradient fw-semibold">AIGenerator</span></a>
+
+      <div class="d-block d-md-block d-lg-none  ms-auto me-2 nav-btn">
+        <a href="./signin.html" class="btn btn-sm text-white btn-link">Sign in</a>
+        <a href="./signup.html" class="btn btn-sm btn-gradient ">Get Started</a>
+      </div>
+
+      <button class="navbar-toggler bg-white " type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto fs-5 gap-3">
+          <li class="nav-item">
+            <a class="nav-link" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#feature">Features</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#gallery">Gallery</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#price">Pricing</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#faq">FAQ</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#blog">Blog</a>
+          </li>
+        </ul>
+
+        <div class="nav-btn d-none d-lg-block">
+          <a href="./signin.html" class="btn btn-lg py-2 px-3 text-white btn-link fs-6 fw-semibold">Sign In</a>
+          <a href="./signup.html" class="btn btn-lg py-2 px-3 btn-gradient fs-6 fw-semibold z-1">
+            Get Started
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- s1 hero section -->
+  <section class="section hero-section ">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-10 col-lg-8  text-center">
+          <h1 class="fw-bold display-2">
+            <span class="left-text d-inline-block">Create Stunning</span>
+            <span class="text-gradient d-inline-block fade-in-text">AI-Generated</span>
+            <span class="right-text d-inline-block">Images in Seconds</span>
+          </h1>
+
+          <h4>
+            Transform your ideas into breathtaking visuals with our
+            cutting-edge AI technology. No design skills needed.
+          </h4>
+
+          <div class="d-md-flex justify-content-center gap-3 mt-4">
+            <a href="#" class="btn btn-bg btn-gradient py-3 px-4  fs-5 fw-semibold sec1-btn">Start Creating Free<i
+                class="fa-solid fa-arrow-right ms-3 fs-6"></i></a>
+            <a href="#" class="btn btn-lg text-white py-3 px-4 fs-5 fw-semibold hero-btn sec1-btn2 mt-3 mt-md-0"><i
+                class="fa-solid fa-play me-3"></i>Watch Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="row justify-content-center mt-2">
+        <!-- icon1 -->
+        <div class="col-md-4 col-lg-3 mt-3 text-center" id="icon1">
+          <div class="card card-icon-div p-3 h-100 w-100 rounded-4">
+            <div class="icon-img d-flex justify-content-center align-items-center mx-auto icon-bg1">
+              <i class="fa-solid fa-brain fs-3"></i>
+            </div>
+            <h4 class="text-white my-2">AI-Powered</h4>
+            <p class="text-white-50 fs-6">Advanced neural networks create photorealistic images</p>
+          </div>
+        </div>
+
+        <!-- icon2 -->
+        <div class="col-md-4 col-lg-3 mt-3 text-center" id="icon2">
+          <div class="card card-icon-div p-3 h-100 w-100 rounded-4">
+            <div class="icon-img d-flex justify-content-center align-items-center mx-auto icon-bg2">
+              <i class="fa-solid fa-bolt fs-3"></i>
+            </div>
+            <h4 class="text-white my-2">Lightning Speed</h4>
+            <p class="text-white-50 fs-6">Generate high-quality images in under 10 seconds</p>
+          </div>
+        </div>
+
+        <!-- icon3 -->
+        <div class="col-md-4 col-lg-3 mt-3 text-center" id="icon3">
+          <div class="card card-icon-div p-3 h-100 w-100 rounded-4">
+            <div class="icon-img d-flex justify-content-center align-items-center mx-auto icon-bg4">
+              <i class="fa-solid fa-palette fs-3"></i>
+            </div>
+            <h4 class="text-white my-2">AI-Powerd</h4>
+            <p class="text-white-50 fs-6">From photorealistic to artistic masterpieces</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="row justify-content-center mt-5 mb-0" id="digit-info">
+        <div class="col-6 col-md-3 col-lg-2 text-center mt-2">
+          <h2 class="fw-bold display-6 text-gradient mb-0">1M+</h2>
+          <p class="fs-6">Images Generated</p>
+        </div>
+
+        <div class="col-6 col-md-3 col-lg-2 text-center mt-2">
+          <h2 class="fw-bold display-6 text-gradient mb-0">50k+</h2>
+          <p class="fs-6">Happy Users</p>
+        </div>
+
+        <div class="col-6 col-md-3 col-lg-2 text-center mt-2">
+          <h2 class="fw-bold display-6 text-gradient mb-0">99.9%</h2>
+          <p class="fs-6">Uptime</p>
+        </div>
+
+        <div class="col-6 col-md-3 col-lg-2 text-center mt-2">
+          <h2 class="fw-bold display-6 text-gradient mb-0">4.9<i class="fa-solid fa-star fs-4"></i> </h2>
+          <p class="fs-6">User Rating</p>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- s2 features -->
+  <section class="section sec-bg2" id="feature">
+    <div class="container">
+      <div class="row justify-content-center feature-title">
+        <div class="col-md-11 col-lg-9 text-center">
+          <h1 class="fw-bold display-3">Powerful Features for <span class="text-gradient">Creative Excellence</span>
+          </h1>
+          <h5>Everything you need to bring your imagination to life with cutting-edge AI technology</h5>
+        </div>
+      </div>
+
+      <div class="row justify-content-center">
+
+        <!-- card1 -->
+        <div class="col-12 col-md-6 col-lg-4 mt-5" id="feature-1">
+          <div class="card feature-card h-100">
+            <div class="card-body p-3">
+              <div class="feature-icon d-flex justify-content-center align-items-center icon-bg2 mb-3">
+                <i class="fa-solid fa-brain fs-3"></i>
+              </div>
+              <h4 class="fw-semibold">Advanced AI Models</h4>
+              <p>Powered by state-of-the-art diffusion models for exceptional quality and creativity.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- card2 -->
+        <div class="col-12 col-md-6 col-lg-4 mt-5" id="feature-2">
+          <div class="card feature-card h-100">
+            <div class="card-body p-3">
+              <div class="feature-icon d-flex justify-content-center align-items-center icon-bg3 mb-3">
+                <i class="fa-solid fa-bolt fs-3"></i>
+              </div>
+              <h4 class="fw-semibold">Lightning Speed</h4>
+              <p>Generate high-resolution images in seconds, not minutes. Perfect for rapid prototyping.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- card3 -->
+        <div class="col-12 col-md-6 col-lg-4 mt-5" id="feature-3">
+          <div class="card feature-card h-100">
+            <div class="card-body p-3">
+              <div class="feature-icon d-flex justify-content-center align-items-center icon-bg4 mb-3">
+                <i class="fa-solid fa-palette fs-3"></i>
+              </div>
+              <h4 class="fw-semibold">Multiple Art Styles</h4>
+              <p>From photorealistic to abstract art, choose from dozens of artistic styles and techniques.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- card4 -->
+        <div class="col-12 col-md-6 col-lg-4 mt-5" id="feature-1">
+          <div class="card feature-card h-100">
+            <div class="card-body p-3">
+              <div class="feature-icon d-flex justify-content-center align-items-center icon-bg5 mb-3">
+                <i class="fa-solid fa-gear fs-3"></i>
+              </div>
+              <h4 class="fw-semibold">Fine-Tuned Control</h4>
+              <p>Adjust parameters like style strength, resolution, and aspect ratio with precision.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- card5 -->
+        <div class="col-12 col-md-6 col-lg-4 mt-5" id="feature-2">
+          <div class="card feature-card h-100">
+            <div class="card-body p-3">
+              <div class="feature-icon d-flex justify-content-center align-items-center icon-bg6 mb-3">
+                <i class="fa-solid fa-download fs-3"></i>
+              </div>
+              <h4 class="fw-semibold">High-Res Downloads</h4>
+              <p>Download your creations in multiple formats and resolutions up to 4K quality.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- card6 -->
+        <div class="col-12 col-md-6 col-lg-4 mt-5" id="feature-3">
+          <div class="card feature-card h-100">
+            <div class="card-body p-3">
+              <div class="feature-icon d-flex justify-content-center align-items-center icon-bg7 mb-3">
+                <i class="fa-solid fa-share-nodes fs-3"></i>
+              </div>
+              <h4 class="fw-semibold">Easy Sharing</h4>
+              <p>Share your masterpieces directly to social media or collaborate with your team.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- card7 -->
+        <div class="col-12 col-md-6 col-lg-4 mt-5" id="feature-1">
+          <div class="card feature-card h-100">
+            <div class="card-body p-3">
+              <div class="feature-icon d-flex justify-content-center align-items-center icon-bg1 mb-3">
+                <i class="fa-solid fa-layer-group fs-3"></i>
+              </div>
+              <h4 class="fw-semibold">Batch Processing</h4>
+              <p>Generate multiple variations simultaneously to explore different creative directions.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- card8 -->
+        <div class="col-12 col-md-6 col-lg-4 mt-5" id="feature-2">
+          <div class="card feature-card h-100">
+            <div class="card-body p-3">
+              <div class="feature-icon d-flex justify-content-center align-items-center icon-bg2 mb-3">
+                <i class="fa-regular fa-image fs-3"></i>
+              </div>
+              <h4 class="fw-semibold">Image Editing</h4>
+              <p>Enhance, modify, and transform existing images with AI-powered editing tools.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- card9 -->
+        <div class="col-12 col-md-6 col-lg-4 mt-5" id="feature-3">
+          <div class="card feature-card h-100">
+            <div class="card-body p-3">
+              <div class="feature-icon d-flex justify-content-center align-items-center icon-bg4 mb-3">
+                <i class="fa-solid fa-wand-magic-sparkles fs-3"></i>
+              </div>
+              <h4 class="fw-semibold">Magic Upscaling</h4>
+              <p>Enhance image resolution up to 8x while maintaining crystal-clear quality.</p>
+            </div>
+          </div>
+        </div>
+
+        <h5 class="text-center mt-5 text-success"><i class="fa-solid fa-wand-magic-sparkles fa-beat fs-5 me-2"></i>Ready
+          to explore all features?<i class="fa-solid fa-wand-magic-sparkles fa-beat fs-5 ms-2"></i></i></h5>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- s3 about us -->
+  <section class="section " id="about">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6 order-1" id="about-left">
+          <h1 class="fw-bold display-3">About <span class="text-gradient">AIGenerator</span></h1>
+          <p class="fs-5">We're pioneering the future of creative expression through artificial intelligence. Our
+            platform democratizes visual creativity, making professional-quality image generation accessible to
+            everyone.</p>
+
+          <p class="fs-6 mt-1">Founded by a team of AI researchers and creative professionals, we believe that
+            technology should amplify human creativity, not replace it. Our mission is to provide tools that inspire and
+            empower creators worldwide.</p>
+
+          <div class="row">
+            <div class="col-md-6" id="about-list-1">
+              <ul class="list-unstyled">
+                <li class="fs-6"><i class="fa-regular fa-circle-check me-2 fs-5 mb-4 icon-green"></i>State-of-the-art AI
+                  models</li>
+                <li class="fs-6"><i class="fa-regular fa-circle-check me-2 fs-5 icon-green"></i>24/7 customer support
+                </li>
+              </ul>
+            </div>
+
+            <div class="col-md-6" id="about-list-2">
+              <ul class="list-unstyled">
+                <li class="fs-6"><i class="fa-regular fa-circle-check me-2 fs-5 mb-4 icon-green"></i>Enterprise-grade
+                  security</li>
+                <li class="fs-6"><i class="fa-regular fa-circle-check me-2 fs-5 icon-green"></i>Regular model updates
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="d-md-flex gap-3">
+            <a href="#" class="btn btn-lg py-2 px-4 btn-gradient d-block d-md-inline fs-6 fw-semibold">Start Creating
+              Now</a>
+            <a href="#"
+              class="btn btn-lg px-4 py-2 hero-btn text-white mt-3 mt-md-0 d-block d-md-inline fs-6 fw-semibold"><i
+                class="fa-solid fa-play me-3"></i>Watch Demo</a>
+          </div>
+        </div>
+
+        <!-- side icons  -->
+        <div class="col-lg-6 order-2 mt-5 mt-lg-0">
+          <div class="row justify-content-center">
+            <!-- icon-1 -->
+            <div class="col-6" id="about-left-1">
+              <div class="card about-icon-card h-100">
+                <div class="card-body p-3">
+                  <div class="d-flex justify-content-center align-items-center">
+                    <div class="about-icon d-flex justify-content-center align-items-center icon-bg1 mb-3">
+                      <i class="fa-solid fa-arrow-up-right-dots fs-4"></i>
+                    </div>
+                  </div>
+                  <h2 class="mb-0 fw-bold text-center text-gradient">50M+</h2>
+                  <p class="fs-6 text-center fw-semibold">Images Generated</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- icon-2 -->
+            <div class="col-6" id="about-left-2">
+              <div class="card about-icon-card h-100">
+                <div class="card-body p-3">
+                  <div class="d-flex justify-content-center align-items-center">
+                    <div class="about-icon d-flex justify-content-center align-items-center icon-bg1 mb-3">
+                      <i class="fa-solid fa-users fs-4"></i>
+                    </div>
+                  </div>
+                  <h2 class="mb-0 fw-bold text-center text-gradient">1M+</h2>
+                  <p class="fs-6 text-center fw-semibold">Active Users</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- icon-3 -->
+            <div class="col-6 mt-4" id="about-left-1">
+              <div class="card about-icon-card h-100">
+                <div class="card-body p-3">
+                  <div class="d-flex justify-content-center align-items-center">
+                    <div class="about-icon d-flex justify-content-center align-items-center icon-bg1 mb-3">
+                      <i class="fa-solid fa-globe fs-4"></i>
+                    </div>
+                  </div>
+                  <h2 class="mb-0 fw-bold text-center text-gradient">150+</h2>
+                  <p class="fs-6 text-center fw-semibold">Countries</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- icon-4 -->
+            <div class="col-6 mt-4" id="about-left-2">
+              <div class="card about-icon-card h-100">
+                <div class="card-body p-3">
+                  <div class="d-flex justify-content-center align-items-center">
+                    <div class="about-icon d-flex justify-content-center align-items-center icon-bg1 mb-3">
+                      <i class="fa-solid fa-award fs-4"></i>
+                    </div>
+                  </div>
+                  <h2 class="mb-0 fw-bold text-center text-gradient">99.9%</h2>
+                  <p class="fs-6 text-center fw-semibold">Uptime</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 mt-4 text-center" id="about-last">
+              <div class="card about-icon-card h-100">
+                <div class="card-body p-3">
+
+                  <h2 class="text-gradient">Join the Revolution</h2>
+                  <p class="fs-6 fw-semibold">Be part of the creative AI movement that's transforming how we create and
+                    share visual content.</p>
+                  <p class="fs-6"><i class="fa-solid fa-circle fa-beat-fade me-2 text-success"></i>Live community of
+                    creators</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- s4 gallery section -->
+  <section class="section sec-bg2" id="gallery">
+    <div class="container">
+      <div class="row justify-content-center" id="gallery-title">
+        <div class="col-md-11 col-lg-9 text-center">
+          <h1 class="display-3 fw-bold">Gallery of <span class="text-gradient">AI Masterpieces</span></h1>
+          <h5>Explore stunning creations made by our community using AI image generation</h5>
+        </div>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="row justify-content-center ">
+        <div class="text-center my-4">
+          <button class="mt-3 btn mx-2 px-3 filter-btn active" data-filter="all">All Styles</button>
+          <button class="mt-3 btn mx-2 px-3 filter-btn" data-filter="photorealistic">Photorealistic</button>
+          <button class="mt-3 btn mx-2 px-3 filter-btn" data-filter="artistic">Artistic</button>
+          <button class="mt-3 btn mx-2 px-3 filter-btn" data-filter="abstract">Abstract</button>
+          <button class="mt-3 btn mx-2 px-3 filter-btn" data-filter="digital-art">Digital Art</button>
+        </div>
+      </div>
+
+      <div class="row justify-content-center">
+        <!-- img-1 -->
+        <div class="col-md-6 col-lg-4 mt-4 ai-pic photorealistic" id="photo-1">
+          <div class="gallery-box position-relative overflow-hidden">
+            <img src="./images/gallery/img-3.jpg" alt="img" class="img-fluid object-fit-cover h-100 w-100 gallery-img">
+            <div class="overlay position-absolute h-100 w-100 p-3 d-flex flex-column justify-content-end">
+              <div class="top-icons position-absolute d-flex gap-2">
+                <span class="fs-5"><i class="ri-heart-line d-flex justify-content-center"></i></span>
+                <span class="fs-5"><i class="ri-share-line d-flex justify-content-center"></i></span>
+                <span class="fs-5"><i class="ri-download-2-line d-flex justify-content-center"></i></span>
+              </div>
+              <div>
+                <span class="label px-2 rounded-pill fs-6 fw-semibold">Photorealistic</span>
+                <h6 class="mb-2">Sunset over mountain landscape with dramatic clouds</h6>
+                <div class="botton-info d-flex justify-content-between">
+                  <span class="fs-6"><i class="ri-heart-line"></i> 234</span>
+                  <span class="fs-6"><i class="ri-download-2-line"></i> 89</span>
+                  <span class="fs-6"><i class="ri-eye-fill"></i> View</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- img-2 -->
+        <div class="col-md-6 col-lg-4 mt-4 ai-pic artistic" id="photo-2">
+          <div class="gallery-box position-relative">
+            <img src="./images/gallery/img-5.jpg" alt="img" class="img-fluid object-fit-cover h-100 w-100 gallery-img">
+            <div class="overlay position-absolute h-100 w-100 p-3 d-flex flex-column justify-content-end">
+              <div class="top-icons position-absolute d-flex gap-2">
+                <span class="fs-5"><i class="ri-heart-line d-flex justify-content-center"></i></span>
+                <span class="fs-5"><i class="ri-share-line  d-flex justify-content-center"></i></span>
+                <span class="fs-5"><i class="ri-download-2-line  d-flex justify-content-center"></i></span>
+              </div>
+              <div>
+                <span class="label px-2 rounded-pill fs-6 fw-semibold">Artistic</span>
+                <h6 class="mb-2">Cyberpunk cityscape with neon lights and rain</h6>
+                <div class="botton-info d-flex justify-content-between">
+                  <span class="fs-6"><i class="ri-heart-line"></i> 234</span>
+                  <span class="fs-6"><i class="ri-download-2-line"></i> 89</span>
+                  <span class="fs-6"><i class="ri-eye-fill"></i> View</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- img-3 -->
+        <div class="col-md-6 col-lg-4 mt-4 ai-pic abstract" id="photo-3">
+          <div class="gallery-box position-relative">
+            <img src="./images/gallery/img-7.jpg" alt="img" class="img-fluid object-fit-cover h-100 w-100 gallery-img">
+            <div class="overlay position-absolute h-100 w-100 p-3 d-flex flex-column justify-content-end">
+              <div class="top-icons position-absolute d-flex gap-2">
+                <span class="fs-5"><i class="ri-heart-line  d-flex justify-content-center"></i></span>
+                <span class="fs-5"><i class="ri-share-line  d-flex justify-content-center"></i></span>
+                <span class="fs-5"><i class="ri-download-2-line  d-flex justify-content-center"></i></span>
+              </div>
+              <div>
+                <span class="label px-2 rounded-pill fs-6 fw-semibold">Abstract</span>
+                <h6 class="mb-2">Fluid dynamics with purple and blue gradients</h6>
+                <div class="botton-info d-flex justify-content-between">
+                  <span class="fs-6"><i class="ri-heart-line"></i> 234</span>
+                  <span class="fs-6"><i class="ri-download-2-line"></i> 89</span>
+                  <span class="fs-6"><i class="ri-eye-fill"></i> View</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- img-4 -->
+        <div class="col-md-6 col-lg-4 mt-4 ai-pic digital-art" id="photo-1">
+          <div class="gallery-box position-relative">
+            <img src="./images/gallery/img-8.jpg" alt="img" class="img-fluid object-fit-cover h-100 w-100 gallery-img ">
+            <div class="overlay position-absolute h-100 w-100 p-3 d-flex flex-column justify-content-end">
+              <div class="top-icons position-absolute d-flex gap-2">
+                <span class="fs-5"><i class="ri-heart-line  d-flex justify-content-center"></i></span>
+                <span class="fs-5"><i class="ri-share-line  d-flex justify-content-center"></i></span>
+                <span class="fs-5"><i class="ri-download-2-line  d-flex justify-content-center"></i></span>
+              </div>
+              <div>
+                <span class="label px-2 rounded-pill fs-6 fw-semibold">Digital Art</span>
+                <h6 class="mb-2">Futuristic robot in minimalist environment</h6>
+                <div class="botton-info d-flex justify-content-between">
+                  <span class="fs-6"><i class="ri-heart-line"></i> 234</span>
+                  <span class="fs-6"><i class="ri-download-2-line"></i> 89</span>
+                  <span class="fs-6"><i class="ri-eye-fill"></i> View</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- img-5 -->
+        <div class="col-md-6 col-lg-4 mt-4 ai-pic  photorealistic" id="photo-2">
+          <div class="gallery-box position-relative">
+            <img src="./images/gallery/img-9.jpg" alt="img" class="img-fluid object-fit-cover h-100 w-100 gallery-img">
+            <div class="overlay position-absolute h-100 w-100 p-3 d-flex flex-column justify-content-end">
+              <div class="top-icons position-absolute d-flex gap-2">
+                <span class="fs-5"><i class="ri-heart-line  d-flex justify-content-center"></i></span>
+                <span class="fs-5"><i class="ri-share-line  d-flex justify-content-center"></i></span>
+                <span class="fs-5"><i class="ri-download-2-line  d-flex justify-content-center"></i></span>
+              </div>
+              <div>
+                <span class="label px-2 rounded-pill fs-6 fw-semibold">Photorealistic</span>
+                <h6 class="mb-2">Portrait of woman with natural lighting</h6>
+                <div class="botton-info d-flex justify-content-between">
+                  <span class="fs-6"><i class="ri-heart-line"></i> 234</span>
+                  <span class="fs-6"><i class="ri-download-2-line"></i> 89</span>
+                  <span class="fs-6"><i class="ri-eye-fill"></i> View</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- img-6 -->
+        <div class="col-md-6 col-lg-4 mt-4 ai-pic artistic" id="photo-3">
+          <div class="gallery-box position-relative">
+            <img src="./images/gallery/img-10.jpg" alt="img" class="img-fluid object-fit-cover h-100 w-100 gallery-img">
+            <div class="overlay position-absolute h-100 w-100 p-3 d-flex flex-column justify-content-end">
+              <div class="top-icons position-absolute d-flex gap-2">
+                <span class="fs-5"><i class="ri-heart-line  d-flex justify-content-center"></i></span>
+                <span class="fs-5"><i class="ri-share-line  d-flex justify-content-center"></i></span>
+                <span class="fs-5"><i class="ri-download-2-line  d-flex justify-content-center"></i></span>
+              </div>
+              <div>
+                <span class="label px-2 rounded-pill fs-6 fw-semibold">Artistic</span>
+                <h6 class="mb-2">Watercolor painting of cherry blossoms</h6>
+                <div class="botton-info d-flex justify-content-between">
+                  <span class="fs-6"><i class="ri-heart-line"></i> 234</span>
+                  <span class="fs-6"><i class="ri-download-2-line"></i> 89</span>
+                  <span class="fs-6"><i class="ri-eye-fill"></i> View</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- img-7 -->
+        <div class="col-md-6 col-lg-4 mt-4 ai-pic abstract" id="photo-1">
+          <div class="gallery-box position-relative">
+            <img src="./images/gallery/img-11.jpg" alt="img"
+              class="img-fluid object-fit-cover h-100 w-100 gallery-img ">
+            <div class="overlay position-absolute h-100 w-100 p-3 d-flex flex-column justify-content-end">
+              <div class="top-icons position-absolute d-flex gap-2">
+                <span class="fs-5"><i class="ri-heart-line  d-flex justify-content-center"></i></span>
+                <span class="fs-5"><i class="ri-share-line  d-flex justify-content-center"></i></span>
+                <span class="fs-5"><i class="ri-download-2-line d-flex justify-content-center"></i></span>
+              </div>
+              <div>
+                <span class="label px-2 rounded-pill fs-6 fw-semibold">Abstract</span>
+                <h6 class="mb-2">Neural network visualization with particles</h6>
+                <div class="botton-info d-flex justify-content-between">
+                  <span class="fs-6"><i class="ri-heart-line"></i> 234</span>
+                  <span class="fs-6"><i class="ri-download-2-line"></i> 89</span>
+                  <span class="fs-6"><i class="ri-eye-fill"></i> View</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- img-8 -->
+        <div class="col-md-6 col-lg-4 mt-4 ai-pic digital-art" id="photo-2">
+          <div class="gallery-box position-relative">
+            <img src="./images/gallery/img-12.jpg" alt="img" class="img-fluid object-fit-cover h-100 w-100 gallery-img">
+            <div class="overlay position-absolute h-100 w-100 p-3 d-flex flex-column justify-content-end">
+              <div class="top-icons position-absolute d-flex gap-2">
+                <span class="fs-5"><i class="ri-heart-line  d-flex justify-content-center"></i></span>
+                <span class="fs-5"><i class="ri-share-line  d-flex justify-content-center"></i></span>
+                <span class="fs-5"><i class="ri-download-2-line d-flex justify-content-center"></i></span>
+              </div>
+              <div>
+                <span class="label px-2 rounded-pill fs-6 fw-semibold">Digital Art</span>
+                <h6 class="mb-2">3D rendered geometric shapes with lighting</h6>
+                <div class="botton-info d-flex justify-content-between">
+                  <span class="fs-6"><i class="ri-heart-line"></i> 234</span>
+                  <span class="fs-6"><i class="ri-download-2-line"></i> 89</span>
+                  <span class="fs-6"><i class="ri-eye-fill"></i> View</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- img-9 -->
+        <div class="col-md-6 col-lg-4 mt-4 ai-pic photorealistic" id="photo-3">
+          <div class="gallery-box position-relative">
+            <img src="./images/gallery/img-14.jpg" alt="img"
+              class="img-fluid object-fit-cover h-100 w-100 gallery-img ">
+            <div class="overlay position-absolute h-100 w-100 p-3 d-flex flex-column justify-content-end">
+              <div class="top-icons position-absolute d-flex gap-2">
+                <span class="fs-5"><i class="ri-heart-line  d-flex justify-content-center"></i></span>
+                <span class="fs-5"><i class="ri-share-line  d-flex justify-content-center"></i></span>
+                <span class="fs-5"><i class="ri-download-2-line  d-flex justify-content-center"></i></span>
+              </div>
+              <div>
+                <span class="label px-2 rounded-pill fs-6 fw-semibold">Photorealistic</span>
+                <h6 class="mb-2">Snow-covered cabin in a mountain valley at twilight in square size</h6>
+                <div class="botton-info d-flex justify-content-between">
+                  <span class="fs-6"><i class="ri-heart-line"></i> 234</span>
+                  <span class="fs-6"><i class="ri-download-2-line"></i> 89</span>
+                  <span class="fs-6"><i class="ri-eye-fill"></i> View</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="d-flex justify-content-center mt-4">
+          <a href="#" class="btn btn-lg hero-btn px-4"><span class="spinner-border spinner-border-sm me-3"></span>Load
+            More Creations</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- s5 client review section -->
+  <section class="section">
+    <div class="container">
+      <div class="row justify-content-center" id="review-title">
+        <div class="col-md-11 col-lg-9 text-center">
+          <h1 class="display-3 fw-bold">What Our Users <span class="text-gradient">Are Saying</span></h1>
+          <h5>Join thousands of creators who are already transforming their workflows with AIGenerate</h5>
+        </div>
+      </div>
+
+      <div class="row justify-content-center">
+        <!-- review-1 -->
+        <div class="col-md-6 col-lg-4  mt-4" id="review-1">
+          <div class="card review-card h-100">
+            <div class="card-body">
+              <div class="position-relative d-flex justify-content-between">
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="quotes me-3">
+                  <i class="fa-solid fa-quote-right fs-5"></i>
+                </div>
+              </div>
+              <p class="fs-6 mt-2 fw-medium">"AIGenerate has completely transformed my creative workflow. The quality
+                and speed are incredible. I can now bring my wildest ideas to life in minutes!"</p>
+              <div class="bottom-info mt-3 d-flex justify-content-start align-items-center gap-3">
+                <!-- img-div and other info -->
+                <div class="user-pic-div">
+                  <img src="./images/user-2.jpg" alt="user" class="user-pic h-100 w-100 object-fit-cover img-fluid">
+                </div>
+                <div>
+                  <h5 class="fw-semibold mb-0">Sarah Chen</h5>
+                  <p class="text-opacity-50 mb-0 fs-6">Digital Artist at Creative Studio</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- review-2 -->
+        <div class="col-md-6 col-lg-4  mt-4" id="review-2">
+          <div class="card review-card h-100">
+            <div class="card-body">
+              <div class="position-relative d-flex justify-content-between">
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="quotes me-3">
+                  <i class="fa-solid fa-quote-right fs-5"></i>
+                </div>
+              </div>
+              <p class="fs-6 mt-2 fw-medium">"Our marketing campaigns have never looked better. The AI-generated visuals
+                are indistinguishable from professional photography, and we save thousands in production costs."</p>
+              <div class="bottom-info mt-3 d-flex justify-content-start align-items-center gap-3">
+                <!-- img-div and other info -->
+                <div class="user-pic-div">
+                  <img src="./images/user-2.jpg" alt="user" class="user-pic h-100 w-100 object-fit-cover img-fluid">
+                </div>
+                <div>
+                  <h5 class="fw-semibold mb-0">Marcus Rodriguez</h5>
+                  <p class="text-opacity-50 mb-0 fs-6">Marketing Director at Tech Startup</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- review-3 -->
+        <div class="col-md-6 col-lg-4  mt-4" id="review-3">
+          <div class="card review-card h-100">
+            <div class="card-body">
+              <div class="position-relative d-flex justify-content-between">
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="quotes me-3">
+                  <i class="fa-solid fa-quote-right fs-5"></i>
+                </div>
+              </div>
+              <p class="fs-6 mt-2 fw-medium">"As a content creator, I need fresh visuals daily. AIGenerate gives me
+                unlimited creative possibilities. My engagement has increased by 300% since I started using it."</p>
+              <div class="bottom-info mt-3 d-flex justify-content-start align-items-center gap-3">
+                <!-- img-div and other info -->
+                <div class="user-pic-div">
+                  <img src="./images/user-2.jpg" alt="user" class="user-pic h-100 w-100 object-fit-cover img-fluid">
+                </div>
+                <div>
+                  <h5 class="fw-semibold mb-0">Emily Watson</h5>
+                  <p class="text-opacity-50 mb-0  fs-6">Content Creator at Social Media</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- review-4 -->
+        <div class="col-md-6 col-lg-4  mt-4" id="review-1">
+          <div class="card review-card h-100">
+            <div class="card-body">
+              <div class="position-relative d-flex justify-content-between">
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="quotes me-3">
+                  <i class="fa-solid fa-quote-right fs-5"></i>
+                </div>
+              </div>
+              <p class="fs-6 mt-2 fw-medium">"The concept art and textures I generate here are game-changing. It's like
+                having a whole art team at my fingertips. My development process is now 10x faster."</p>
+              <div class="bottom-info mt-3 d-flex justify-content-start align-items-center gap-3">
+                <!-- img-div and other info -->
+                <div class="user-pic-div">
+                  <img src="./images/user-2.jpg" alt="user" class="user-pic h-100 w-100 object-fit-cover img-fluid">
+                </div>
+                <div>
+                  <h5 class="fw-semibold mb-0">David Kim</h5>
+                  <p class="text-opacity-50 mb-0  fs-6">Game Developer at Indie Games</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- review-5 -->
+        <div class="col-md-6 col-lg-4  mt-4" id="review-2">
+          <div class="card review-card h-100">
+            <div class="card-body">
+              <div class="position-relative d-flex justify-content-between">
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="quotes me-3">
+                  <i class="fa-solid fa-quote-right fs-5"></i>
+                </div>
+              </div>
+              <p class="fs-6 mt-2 fw-medium">"The consistency and quality of brand assets I can create is amazing. My
+                clients are blown away by the speed and creativity of our deliverables."</p>
+              <div class="bottom-info mt-3 d-flex justify-content-start align-items-center gap-3">
+                <!-- img-div and other info -->
+                <div class="user-pic-div">
+                  <img src="./images/user-2.jpg" alt="user" class="user-pic h-100 w-100 object-fit-cover img-fluid">
+                </div>
+                <div>
+                  <h5 class="fw-semibold mb-0">Lisa Thompson</h5>
+                  <p class="text-opacity-50 mb-0  fs-6">Brand Designer at Design Agency</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- review-6 -->
+        <div class="col-md-6 col-lg-4  mt-4" id="review-3">
+          <div class="card review-card h-100">
+            <div class="card-body">
+              <div class="position-relative d-flex justify-content-between">
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="quotes me-3">
+                  <i class="fa-solid fa-quote-right fs-5"></i>
+                </div>
+              </div>
+              <p class="fs-6 mt-2 fw-medium">"This tool complements my photography perfectly. I can create stunning
+                backgrounds and enhance my work in ways I never thought possible."</p>
+              <div class="bottom-info mt-3 d-flex justify-content-start align-items-center gap-3">
+                <!-- img-div and other info -->
+                <div class="user-pic-div">
+                  <img src="./images/user-2.jpg" alt="user" class="user-pic h-100 w-100 object-fit-cover img-fluid">
+                </div>
+                <div>
+                  <h5 class="fw-semibold mb-0">Alex Johnson</h5>
+                  <p class="text-opacity-50 mb-0 fs-6">Photographer at Freelance</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="row justify-content-center mt-5" id="review-digit-info">
+        <div class=" col-md-10 col-lg-9  text-center">
+
+          <div class="row justify-content-center">
+
+            <div class="col-md-4 text-center mt-3 mt-md-0">
+
+              <h1 class="text-gradient fw-bold mb-0">4.9/5</h1>
+              <p class="fs-6 fw-normal mb-0 fw-semibold">Average Rating</p>
+
+            </div>
+
+            <div class="col-md-4 text-center mt-3 mt-md-0">
+
+              <h1 class="text-gradient fw-bold mb-0 ">10K+</h1>
+              <p class="fs-6 fw-normal mb-0">Happy Users</p>
+
+            </div>
+
+            <div class="col-md-4 mt-3 mt-md-0">
+
+              <h1 class="text-gradient fw-bold mb-0">98%</h1>
+              <p class="fs-6 fw-normal mb-0">Satisfaction</p>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- <div class="row justify-content-center mt-5">
+            <div class=" col-md-9 col-lg-6  text-center">
+            <div class="numeric-info p-3 ">
+              <div class="d-md-flex flex-row justify-content-center align-items-center gap-5">
+                <div >
+                <h3 class="text-gradient fw-bold mb-0">4.9/5</h3>
+                <p class="fs-6 fw-normal mb-0">Average Rating</p>
+                </div>
+                
+                <div class="mt-3 mt-md-0">
+                <h3 class="text-gradient fw-bold mb-0 ">10K+</h3>
+                <p class="fs-6 fw-normal mb-0">Happy Users</p>
+                </div>
+    
+                <div class="mt-3 mt-md-0">
+                <h3 class="text-gradient fw-bold mb-0">98%</h3>
+                <p class="fs-6 fw-normal mb-0">Satisfaction</p>
+                </div>
+
+              </div>
+            </div>
+          </div>
+          </div> -->
+
+    </div>
+  </section>
+
+  <!-- s6 price -->
+  <section class="section sec-bg2" id="price">
+    <div class="container">
+      <div class="row justify-content-center" id="price-title">
+        <div class="col-md-11 col-lg-9 text-center">
+          <h1 class="display-3 fw-bold">Simple Transparent <span class="text-gradient">Pricing</span></h1>
+          <h5>Choose the perfect plan for your creative needs. Upgrade or downgrade at any time.</h5>
+        </div>
+      </div>
+
+      <div class="row justify-content-center mt-5">
+        <!-- price card-1 -->
+        <div class="col-lg-4 mt-5 mt-lg-0">
+          <div class="card price-card price-1 h-100 position-relative">
+            <div class="card-body p-3">
+              <div class="d-flex justify-content-center">
+                <div class="price-icon d-flex justify-content-center align-items-center icon-bg4">
+                  <i class="ri-sparkling-2-fill fs-1"></i>
+                </div>
+              </div>
+              <h3 class="text-center fw-bold mt-3">Starter</h3>
+              <p class="fs-6 fw-normal text-center">Perfect for getting started with AI image generation</p>
+              <p class="text-center"><span class="text-gradient fw-bold display-6 my-2">Free</span> /forever</p>
+
+              <ul class="list-unstyled fs-6 px-3 service-list ">
+                <li class="mb-2"><i class="fa-regular fa-circle-check me-2 fs-5"></i>10 images per month</li>
+                <li class="mb-2"><i class="fa-regular fa-circle-check me-2 fs-5"></i>Basic resolution (512x512)</li>
+                <li class="mb-2"><i class="fa-regular fa-circle-check me-2 fs-5"></i>Standard processing speed</li>
+                <li class="mb-2"><i class="fa-regular fa-circle-check me-2 fs-5"></i>Community gallery access</li>
+                <li class="mb-2"><i class="fa-regular fa-circle-check me-2 fs-5"></i>Basic style options</li>
+                <li class="mb-2"><i class="fa-regular fa-circle-check me-2 fs-5"></i>Email support</li>
+
+              </ul>
+
+              <div class="justify-content-center">
+                <a href="#" class="btn btn-lg w-100 hero-btn fw-semibold">Get Started</a>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- price card-2 -->
+        <div class="col-lg-4 mt-5 mt-lg-0">
+          <div class="card price-card price-2 h-100 position-relative overflow-hidden">
+            <div class="card-body p-3">
+              <span class="icon-bg3 position-absolute fw-semibold card-ribon ">Most Popular</span>
+              <div class="d-flex justify-content-center">
+                <div class="price-icon d-flex justify-content-center align-items-center icon-bg3">
+                  <i class="fa-solid fa-bolt fs-1"></i>
+                </div>
+              </div>
+              <h3 class="text-center fw-bold mt-3">Pro</h3>
+              <p class="fs-6 fw-normal text-center">Ideal for creators and professionals</p>
+              <p class="text-center"><span class="text-gradient fw-bold display-6 my-2">$19</span>/per month</p>
+
+              <ul class="list-unstyled fs-6 px-3 service-list ">
+                <li class="mb-2"><i class="fa-regular fa-circle-check me-2 fs-5"></i>500 images per month</li>
+                <li class="mb-2"><i class="fa-regular fa-circle-check me-2 fs-5"></i>High resolution (1024x1024)</li>
+                <li class="mb-2"><i class="fa-regular fa-circle-check me-2 fs-5"></i>Priority processing</li>
+                <li class="mb-2"><i class="fa-regular fa-circle-check me-2 fs-5"></i>Advanced style library</li>
+                <li class="mb-2"><i class="fa-regular fa-circle-check me-2 fs-5"></i>Batch generations</li>
+                <li class="mb-2"><i class="fa-regular fa-circle-check me-2 fs-5"></i>API access</li>
+                <li class="mb-2"><i class="fa-regular fa-circle-check me-2 fs-5"></i>Priority support</li>
+                <li class="mb-2"><i class="fa-regular fa-circle-check me-2 fs-5"></i>Commercial license</li>
+
+              </ul>
+
+              <div class="justify-content-center">
+                <a href="#" class="btn btn-lg w-100 btn-gradient fw-semibold">Choose Plan</a>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- price card-3 -->
+        <div class="col-lg-4 mt-5 mt-lg-0">
+          <div class="card price-card price-3 h-100 position-relative">
+            <div class="card-body p-3">
+              <div class="d-flex justify-content-center">
+                <div class="price-icon d-flex justify-content-center align-items-center icon-bg5">
+                  <i class="fa-solid fa-crown fs-1"></i>
+                </div>
+              </div>
+              <h3 class="text-center fw-bold mt-3">Enterprise</h3>
+              <p class="fs-6 fw-normal text-center">For teams and businesses with advanced needs</p>
+              <p class="text-center"><span class="text-gradient fw-bold display-6 my-2">$99</span> /per month</p>
+
+              <ul class="list-unstyled fs-6 px-3 service-list ">
+                <li class="mb-2"><i class="fa-regular fa-circle-check me-2 fs-5"></i>Unlimited images</li>
+                <li class="mb-2"><i class="fa-regular fa-circle-check me-2 fs-5"></i>Ultra-high resolution (2048x2048)
+                </li>
+                <li class="mb-2"><i class="fa-regular fa-circle-check me-2 fs-5"></i>Fastest processing</li>
+                <li class="mb-2"><i class="fa-regular fa-circle-check me-2 fs-5"></i>Custom model training</li>
+                <li class="mb-2"><i class="fa-regular fa-circle-check me-2 fs-5"></i>White-label solution</li>
+                <li class="mb-2"><i class="fa-regular fa-circle-check me-2 fs-5"></i>Advanced API features</li>
+                <li class="mb-2"><i class="fa-regular fa-circle-check me-2 fs-5"></i>Dedicated support</li>
+                <li class="mb-2"><i class="fa-regular fa-circle-check me-2 fs-5"></i>Enterprise license</li>
+                <li class="mb-2"><i class="fa-regular fa-circle-check me-2 fs-5"></i>SLA guarantee</li>
+
+              </ul>
+
+              <div class="justify-content-center">
+                <a href="#" class="btn btn-lg w-100 hero-btn fw-semibold ">Get Started</a>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <h6 class="text-opacity-25 mt-5  text-center">All plans include 14-day free trial • No setup fees • Cancel
+          anytime</h6>
+
+        <p class="text-center text-success fs-6 fw-semibold"><i
+            class="fa-solid fa-wand-magic-sparkles fa-beat me-2"></i>Need a custom plan? Contact our sales team<i
+            class="fa-solid fa-wand-magic-sparkles fa-beat ms-2"></i></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- s7 faqs -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="row justify-content-center" id="faq-title">
+        <div class="d-flex justify-content-center align-items-center">
+          <div class="que-icon d-flex justify-content-center align-items-center icon-bg1">
+            <i class="fa-regular fa-circle-question fs-2"></i>
+          </div>
+        </div>
+        <div class="col-lg-9 text-center">
+          <h1 class="display-3 fw-bold">Frequently Asked <span class="text-gradient">Questions</span></h1>
+          <h5>Everything you need to know about AIGenerate. Can't find what you're looking for? Feel free to reach out
+            to our support team.</h5>
+        </div>
+      </div>
+
+      <div class="row justify-content-center mt-5" >
+        <div class="col-lg-10 text-center">
+          <!-- accordion -->
+          <div class="accordion" id="accordionExample">
+            <!-- q-a-1 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+                  aria-expanded="true" aria-controls="collapseOne">
+                  How does AI image generation work?
+                </button>
+              </h2>
+              <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                <div class="accordion-body text-start">
+                  Our AI uses advanced diffusion models trained on millions of images to understand and generate visual
+                  content. Simply describe what you want in text, and our AI translates your words into stunning visuals
+                  using deep learning algorithms.
+                </div>
+              </div>
+            </div>
+
+            <!-- q-a-2 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                  What image formats and resolutions are supported?
+                </button>
+              </h2>
+              <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body text-start">
+                  We support PNG, JPEG, and WebP formats. You can generate images from 512x512 up to 4096x4096 pixels.
+                  Higher resolutions are available with our Pro and Enterprise plans, perfect for print and professional
+                  use.
+                </div>
+              </div>
+            </div>
+
+            <!-- q-a-3 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                  Is there a limit to how many images I can generate?
+                </button>
+              </h2>
+              <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body text-start">
+                  It depends on your plan. Free users get 10 images per month, Basic plan includes 100 images, Pro
+                  offers 1,000 images, and Enterprise provides unlimited generation. All plans reset monthly.
+                </div>
+              </div>
+            </div>
+
+            <!-- q-a-4 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                  Can I use generated images commercially?
+                </button>
+              </h2>
+              <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body text-start">
+                  Yes! All images generated with our paid plans come with full commercial rights. You can use them for
+                  marketing, products, websites, or any commercial purpose. Free plan images are for personal use only.
+                </div>
+              </div>
+            </div>
+
+            <!-- q-a-5 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                  How long does it take to generate an image?
+                </button>
+              </h2>
+              <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body text-start">
+                  Most images are generated in 10-30 seconds, depending on complexity and resolution. Our servers are
+                  optimized for speed, and we're constantly improving generation times while maintaining quality.
+                </div>
+              </div>
+            </div>
+
+            <!-- q-a-6 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+                  Can I edit or modify generated images?
+                </button>
+              </h2>
+              <div id="collapseSix" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body text-start">
+                  Absolutely! We offer built-in editing tools including inpainting, outpainting, and style transfer. You
+                  can also download images and edit them in your favorite software like Photoshop or GIMP.
+                </div>
+              </div>
+            </div>
+
+            <!-- q-a-7 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapseSeven" aria-expanded="false" aria-controls="collapseSeven">
+                  Is my data and generated content secure?
+
+                </button>
+              </h2>
+              <div id="collapseSeven" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body text-start">
+                  Yes, security is our priority. All data is encrypted in transit and at rest. Your prompts and
+                  generated images are private by default. We never use your content to train our models without
+                  explicit permission.
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+
+      <!-- que-box -->
+      <div class="row justify-content-center mt-5" id="que-box">
+        <div class="col-md-9 col-lg-7 text-center">
+          <div class="card que-card">
+            <div class="card-body p-4">
+              <h2 class="fw-bold">Still have questions?</h2>
+              <p class="fs-6 fw-normal">Our support team is here to help you get the most out of AIGenerate. We
+                typically respond within 2 hours.</p>
+
+              <div class="d-md-flex justify-content-center gap-3 mt-4 mb-0">
+                <a href="#" class="btn btn-lg py-2 px-3 btn-gradient fs-6 fw-semibold d-block d-lg-inline"><i
+                    class="fa-regular fa-comment fs-5 me-2 justify-content-center"></i>Contact Support</a>
+                <a href="#"
+                  class="btn btn-lg px-3 py-2 hero-btn text-white fs-6 fw-semibold mt-3 mt-md-0 d-block d-lg-inline">View
+                  Documentation</a>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- s8 blogs -->
+  <section class="section sec-bg2" id="blog">
+    <div class="container">
+      <div class="row justify-content-center" id="blog-title">
+        <div class="d-flex justify-content-center align-items-center">
+          <div class="que-icon d-flex justify-content-center align-items-center icon-bg1">
+            <i class="ri-book-open-line fs-2"></i>
+          </div>
+        </div>
+        <div class="col-lg-9 text-center">
+          <h1 class="display-3 fw-bold">Latest from Our <span class="text-gradient">Blog</span></h1>
+          <h5>Stay updated with the latest trends, tutorials, and insights in AI-generated content creation</h5>
+        </div>
+      </div>
+
+      <div class="row justify-content-center mt-2">
+        <!-- card-1 -->
+        <div class="col-lg-4 mt-3" id="blog-1">
+          <div class="card blog-card position-relative h-100">
+            <img src="./images/blog/img-15.jpg" alt="img" class="rounded-2 object-fit-cover">
+            <span class="rounded-pill position-absolute mt-3 ms-2 px-3 py-1 fw-semibold img-span">AI Trends</span>
+            <div class="crad-body p-3 ">
+              <span class="time-info p-1 rounded-2">5 min read</span>
+              <h4 class="card-title fw-bold mt-2">The Future of AI in Creative Industries</h4>
+              <p class="fs-6">
+                Explore how artificial intelligence is revolutionizing creative workflows and what it means for artists,
+                designers, and content...
+              </p>
+              <div class="d-flex justify-content-between blog-info">
+                <span><i class="fa-solid fa-user me-2"></i>Sarah Johnson</span>
+                <span><i class="fa-solid fa-calendar ms-2 me-2"></i>Dec 15,2024</span>
+              </div>
+
+              <a href="#" class="blog-card-footer d-flex justify-content-between align-items-center mt-3 p-2 ">
+                <span class="fs-6">Read More</span>
+                <span><i class="fa-solid fa-arrow-right me-2"></i></span>
+              </a>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- card-2 -->
+        <div class="col-lg-4 mt-3" id="blog-2">
+          <div class="card blog-card position-relative h-100">
+            <img src="./images/blog/img-16.jpg" alt="img" class="rounded-2 object-fit-cover">
+            <span class=" rounded-pill position-absolute mt-3 ms-2 px-3 py-1 fw-semibold img-span">Tutorial</span>
+            <div class="crad-body p-3 ">
+              <span class="time-info p-1 rounded-2">8 min read</span>
+              <h4 class="card-title fw-bold mt-2">Mastering Prompt Engineering for Better Results</h4>
+              <p class="fs-6">
+                Learn the art and science of crafting perfect prompts to get exactly the images you envision. Tips,
+                tricks, and best practices included.
+              </p>
+              <div class="d-flex justify-content-between blog-info">
+                <span><i class="fa-solid fa-user me-2"></i>Alex Chen</span>
+                <span><i class="fa-solid fa-calendar ms-2 me-2"></i>Dec 12, 2024</span>
+              </div>
+
+              <a href="#" class="blog-card-footer d-flex justify-content-between align-items-center mt-3 p-2 ">
+                <span class="fs-6">Read More</span>
+                <span><i class="fa-solid fa-arrow-right me-2"></i></span>
+              </a>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- card-3 -->
+        <div class="col-lg-4 mt-3" id="blog-3">
+          <div class="card blog-card position-relative h-100">
+            <img src="./images/blog/img-17.jpg" alt="img" class="rounded-2 object-fit-cover">
+            <span class=" rounded-pill position-absolute mt-3 ms-2 px-3 py-1 img-span fw-semibold">Ethics</span>
+            <div class="crad-body p-3 ">
+              <span class="time-info p-1 rounded-2">6 min read</span>
+              <h4 class="card-title fw-bold mt-2">AI-Generated Art: Ethics and Copyright Considerations</h4>
+              <p class="fs-6">
+                A comprehensive look at the legal and ethical landscape surrounding AI-generated content and what
+                creators need to know.
+              </p>
+              <div class="d-flex justify-content-between blog-info">
+                <span><i class="fa-solid fa-user me-2"></i>Dr. Maria Rodriguez</span>
+                <span><i class="fa-solid fa-calendar ms-2 me-2"></i>Dec 10, 2024</span>
+              </div>
+
+              <a href="#" class="blog-card-footer d-flex justify-content-between align-items-center mt-3 p-2 ">
+                <span class="fs-6">Read More</span>
+                <span><i class="fa-solid fa-arrow-right me-2"></i></span>
+              </a>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-5 d-flex justify-content-center">
+          <a href="#" class="btn btn-lg btn-gradient fs-6 fw-semibold">View All Articles<i
+              class="fa-solid fa-arrow-right ms-3"></i></a>
+        </div>
+      </div>
+
+      <!-- last box -->
+      <div class="row justify-content-center mt-5" id="blog-last-box">
+        <div class="col-md-9 col-lg-7 text-center">
+          <div class="card que-card">
+            <div class="card-body py-4 px-5">
+              <h2 class="fw-bold">Stay in the Loop</h2>
+              <p class="fs-6 fw-normal">Get the latest articles, tutorials, and AI insights delivered straight to your
+                inbox. No spam, just valuable content.</p>
+
+              <form class="mt-4">
+                <div class="d-md-flex justify-content-center align-items-center gap-3">
+                  <input type="email" class="form-control w-100 fs-6 fw-normal" placeholder="Enter your email"
+                    name="email">
+                  <button class="btn btn-lg btn-gradient fs-6 fw-semibold mt-3 mt-md-0">Subscribe</button>
+                </div>
+              </form>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer class="pt-5 pb-3 ">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 order-1 order-lg-0">
+          <a href="#">
+            <img src="./images/ai-logo2.png" alt="logo" class="footer-logo" />
+            <span class="fw-bold text-gradient">AIGenerator</span></a>
+
+
+          <p class="fs-6 mt-3">Transform your imagination into stunning visuals with our cutting-edge AI image
+            generation platform. Create, explore, and inspire with the power of artificial intelligence.</p>
+
+          <h5 class="mt-4">Stay Updated</h5>
+          <form>
+            <div class="d-flex justify-content-around gap-2">
+              <input type="text" placeholder="Enter your email" class="w-100 fs-6 form-control">
+              <button class="btn btn-lg btn-gradient fs-6 fw-semibold">Subscribe</button>
+            </div>
+          </form>
+          <p class="fs-6 mt-1 text-muted text-white-50">Get the latest updates, tips, and exclusive offers.</p>
+        </div>
+
+
+        <div class="offset-lg-1 col-lg-7 order-2 order-lg-0">
+          <div class="row tab-list ">
+            <!-- col--1 -->
+            <div class="col-6 col-md-3">
+              <h5 class="fw-semibold">Product</h5>
+              <ul class="list-unstyled fs-6">
+                <a href="#">
+                  <li class="mb-2">Features</li>
+                </a>
+                <a href="#">
+                  <li class="mb-2">Gallery</li>
+                </a>
+                <a href="#">
+                  <li class="mb-2">Pricing</li>
+                </a>
+                <a href="#">
+                  <li class="mb-2">Changelog</li>
+                </a>
+                <a href="#">
+                  <li class="mb-2">API Documentation</li>
+                </a>
+              </ul>
+            </div>
+
+            <!-- col--2 -->
+            <div class="col-6 col-md-3">
+              <h5 class="fw-semibold">Company</h5>
+              <ul class="list-unstyled fs-6">
+                <a href="#">
+                  <li class="mb-2">About Us</li>
+                </a>
+                <a href="#">
+                  <li class="mb-2">Careers</li>
+                </a>
+                <a href="#">
+                  <li class="mb-2">Blog</li>
+                </a>
+                <a href="#">
+                  <li class="mb-2">Press kit</li>
+                </a>
+                <a href="#">
+                  <li class="mb-2">Contact</li>
+                </a>
+              </ul>
+            </div>
+
+            <!-- col--3 -->
+            <div class="col-6 col-md-3">
+              <h5 class="fw-semibold">Resources</h5>
+              <ul class="list-unstyled fs-6">
+                <a href="#">
+                  <li class="mb-2">Help Center</li>
+                </a>
+                <a href="#">
+                  <li class="mb-2">Community</li>
+                </a>
+                <a href="#">
+                  <li class="mb-2">Tutorials</li>
+                </a>
+                <a href="#">
+                  <li class="mb-2">Inspiration</li>
+                </a>
+                <a href="#">
+                  <li class="mb-2">Templates</li>
+                </a>
+              </ul>
+            </div>
+
+            <!-- col--4 -->
+            <div class="col-6 col-md-3">
+              <h5 class="fw-semibold">Legal</h5>
+              <ul class="list-unstyled fs-6">
+                <a href="#">
+                  <li class="mb-2">Privacy Policy</li>
+                </a>
+                <a href="#">
+                  <li class="mb-2">Terms of Service</li>
+                </a>
+                <a href="#">
+                  <li class="mb-2">Cookie Policy</li>
+                </a>
+                <a href="#">
+                  <li class="mb-2">GDPR</li>
+                </a>
+                <a href="#">
+                  <li class="mb-2">License</li>
+                </a>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <hr>
+      <div class="d-flex flex-column flex-lg-row justify-content-between align-items-center order-3 order-lg-0 ">
+        <span class="fs-6 text-center mt-3 mt-lg-0">&copy; 2024 AIGenerator. Made with<i
+            class="fa-regular fa-heart fa-beat text-danger px-2"></i>by our team</span>
+        <span class="fs-6  mt-3 mt-lg-0">
+          <div class="d-flex gap-3 align-items-center">
+            Follow us :
+            <a href="https://x.com" class="icon-back justify-content-center align-items-center d-flex"><i
+                class="fa-brands fa-twitter"></i></a>
+            <a href="https://github.com" class="icon-back justify-content-center align-items-center d-flex"><i
+                class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com" class="icon-back justify-content-center align-items-center d-flex"><i
+                class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://mail.google.com/" class="icon-back justify-content-center align-items-center d-flex"><i
+                class="fa-regular fa-envelope"></i></a>
+          </div>
+        </span>
+        <a href="#" class="hero-btn p-2 fs-6 rounded-3 mt-3 mt-lg-0">Back to Top </a>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+    integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="./js/bootstrap.bundle.min.js"></script>
+  <script src="./js/script.js"></script>
+</body>
+
+</html>

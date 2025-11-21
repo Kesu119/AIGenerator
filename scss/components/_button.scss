@@ -1,0 +1,26 @@
+//button scss
+.hero-btn {
+  border: 1px solid $blue;
+  color: $white !important;
+  &:hover {
+    border: 1px solid $blue;
+    background: lighten($black, 10%);
+    box-shadow: 0 0 15px rgba($blue, 0.7), 0 0 25px rgba($blue, 0.6);
+  }
+}
+
+//btn -gradient color
+.btn-gradient {
+  background: $gradient-color1;
+  color: $white !important;
+  border: none;
+}
+
+//auth page sign-up page
+.sign-in-btn {
+  &:hover {
+    background-color: $white;
+    color: $green;
+  }
+}
+
